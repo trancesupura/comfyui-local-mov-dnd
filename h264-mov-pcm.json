@@ -1,0 +1,11 @@
+{
+    "main_pass": [
+        "-n", "-c:v", "libx264",
+        "-pix_fmt", "yuv420p",
+        "-crf", "10"
+    ],
+    "audio_pass": [
+        "-c:a", "pcm_s16le"
+    ],
+    "extension": "mov"
+}
