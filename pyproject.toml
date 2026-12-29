@@ -1,0 +1,18 @@
+[project]
+name = "comfyui-local-mov-dnd"
+description = "Drag-and-drop local .mov videos into ComfyUI and auto-sync h264-mov-pcm.json for VHS."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/trancesupura/comfyui-local-mov-dnd"
+# Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/trancesupura/comfyui-local-mov-dnd#readme"
+"Bug Tracker" = "https://github.com/trancesupura/comfyui-local-mov-dnd/issues"
+
+[tool.comfy]
+PublisherId = "trance-supura"
+DisplayName = "ComfyUI Local MOV DnD"
+Icon = ""
+includes = []
